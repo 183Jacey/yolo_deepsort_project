@@ -1,0 +1,24 @@
+# 数据集（大文件，不上传）
+data_set/VisDrone2019-DET-*/
+data_set/final_merged_dataset/
+data_set/merged_dataset/
+data_set/mydata/
+
+# 模型权重（大文件，不上传）
+weights/
+
+# 缓存和编译文件
+__pycache__/
+*.pyc
+python_practice/bin/
+
+# 临时生成的文件
+*.jpg
+*.csv
+test/
+*.log
+.DS_Store
+
+# 系统文件
+.vscode
+
