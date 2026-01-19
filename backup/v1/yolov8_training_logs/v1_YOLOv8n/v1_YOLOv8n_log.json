@@ -1,0 +1,16 @@
+{
+    "model_name": "YOLOv8n",
+    "epochs": 100,
+    "batch_size": 16,
+    "img_size": 640,
+    "dataset_path": "/root/autodl-tmp/final_merged_dataset/dataset.yaml",
+    "dataset_size": "95张图片",
+    "train_device": "RTX 5090",
+    "train_start_time": "2026-01-19 18:48:42",
+    "train_end_time": "2026-01-19 18:54:13",
+    "mAP50": 0.3011883433915503,
+    "mAP50-95": 0.12355070543469693,
+    "box_loss": 1.84089,
+    "cls_loss": 1.16436,
+    "train_time": "未知"
+}
